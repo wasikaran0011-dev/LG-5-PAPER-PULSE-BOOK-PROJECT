@@ -1,0 +1,148 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+
+/* GLOBAL FONT APPLY */
+body, h1, h2, h3, p, li, button {
+    font-family: "Open Sans", sans-serif !important;
+}
+
+/* HOME SECTION */
+.bg1 {
+    background-image: url('https://res.cloudinary.com/dytooazwh/image/upload/v1762011227/Cozy_Reading_Nook_with_Warm_Rustic_Charm_ge5gmz.jpg');
+    height: 100vh;
+    background-size: cover;
+    border-radius: 5px;
+}
+
+.card1 {
+    background: transparent;
+    height: 35vh;
+    width: 100vw;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    backdrop-filter: blur(9px) brightness(112%);
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.button1 {
+    border-radius: 8px;
+    margin: 10px;
+    padding: 6px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(5px);
+    background: rgba(2, 2, 2, 0.15);
+    font-weight: bold;
+    color: white;
+}
+
+/* WORLD OF BOOKS BACKGROUND */
+.bg2 {
+    background-image: url('https://res.cloudinary.com/dytooazwh/image/upload/v1762013277/download_yehitr.jpg');
+    width: 100%;
+    background-size: cover;
+    text-align: center;
+    color: white;
+    padding-bottom: 25px;
+}
+
+/* --- FIXED PERFECT BOOK CONTAINERS --- */
+.card2 {
+    background-color: #654321;
+    height: 45vh;
+    width: 75vw;
+    border-radius: 10px;
+    margin: 15px auto;
+    display: flex;
+    gap: 22px;
+    padding: 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+/* TEXT SIDE */
+.card2 > div:first-child {
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* IMAGE CONTAINER */
+.image1 {
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+/* IMAGE PERFECT FIT */
+.image1 img {
+    width: 60%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* CLICK → IMAGE SHRINK */
+.card2:active img {
+    transform: scale(0.85);
+}
+
+/* SUGGESTION & DETAILS SECTIONS */
+.bg3 {
+    background-color: #6F4E37;
+    min-height: 100vh;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* IMAGE IN DETAILS & SUGGESTIONS */
+.image2 {
+    height: 50vh;
+    width: 50vh;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPH STYLING */
+.para {
+    color: #FFFDDD;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* SUGGESTIONS HEADING MARGIN */
+.bg3 h1 {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+/* SUGGESTIONS LIST BLOCK MARGIN */
+.bg3 ul {
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    list-style: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* EXTRA CLEAN SPACING INSIDE DETAILS */
+.bg3 > * {
+    margin-bottom: 22px !important;
+}
